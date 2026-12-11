@@ -1,0 +1,9 @@
+schema_version: 20180708
+name: social-daily-sync
+version: 0.0.1
+runtime: node20
+build_image: fnproject/node:20-dev
+run_image: fnproject/node:20
+entrypoint: node dist/func.js
+memory: 512
+timeout: 120

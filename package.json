@@ -1,0 +1,22 @@
+{
+  "name": "influencehub-oci-sync",
+  "version": "1.0.0",
+  "description": "OCI Serverless Function (Fn Project) consuming Oracle Queue messages to sync 1-day social metrics into PostgreSQL",
+  "main": "dist/func.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/func.js",
+    "test:local": "node dist/local-test.js"
+  },
+  "dependencies": {
+    "@fnproject/fdk": "^0.0.34",
+    "dotenv": "^16.4.5",
+    "pg": "^8.13.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/pg": "^8.11.10",
+    "typescript": "^5.6.0"
+  }
+}
